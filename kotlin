@@ -1,0 +1,3 @@
+// Use OpenGL ES 3.0 or Vulkan
+// Implement: Hardware acceleration
+// Target: 60 FPS on Snapdragon 855+

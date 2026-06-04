@@ -1,0 +1,18 @@
+
+## 🚀 Getting Started
+
+### Flutter
+```bash
+cd flutter-app
+flutter pub get
+flutter run
+
+Experience the thrill of Premier League football!
+
+Features:
+- Play as any Premier League team
+- Stunning 3D graphics
+- Real players and realistic gameplay
+- Multiplayer matches
+- Squad management
+- Real-time scores
